@@ -17,7 +17,7 @@ An AI-powered application that screens resumes against job descriptions using **
 | 📄 Resume Parsing | Extracts text from PDF (pdfplumber + PyPDF2 fallback) and DOCX |
 | 🧠 Semantic Matching | FAISS vector search with Gemini embeddings |
 | 📊 Weighted Scoring | Skills 40% · Experience 30% · Projects 20% · Education 10% |
-| 🤖 AI Analysis | Gemini 2.5 Pro identifies strengths, gaps, and insights |
+| 🤖 AI Analysis | Gemini 3.8 Flash identifies strengths, gaps, and insights |
 | 📋 Recruiter Reports | Interview questions, red flags, hiring recommendations |
 | ⬇️ Export | Download reports as JSON or PDF |
 
@@ -39,7 +39,7 @@ rag_engine.py
     ├── Embedding Service ──►  Gemini gemini-embedding-2
     ├── FAISS Vector Store ──►  Chunked semantic index
     ├── Context Retrieval ──►  Top-K similarity search
-    └── Analysis Chain  ──►  Gemini 2.5 Pro → Structured JSON
+    └── Analysis Chain  ──►  Gemini 3.8 Flash → Structured JSON
     │
     ▼
 scoring_engine.py     ──►  Weighted score + grade + decision
@@ -55,14 +55,14 @@ report_generator.py   ──►  JSON / PDF export
 ### Prerequisites
 
 - Python 3.12+
-- Google API Key with Gemini 2.5 Pro access
+- Google API Key with Gemini 3.8 Flash access
   - Get yours at: https://aistudio.google.com/app/apikey
 
 ### Local Setup
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Nifras7/ai-hiring-assistant.git
+git clone https://github.com/mohamed-faris2023/AI-Hiring-Assistant.git
 cd ai-hiring-assistant
 
 # 2. Install dependencies
@@ -100,7 +100,7 @@ EMBEDDING_MODEL = "models/gemini-embedding-2"
 
 In `config.py`, these defaults are set:
 ```python
-GEMINI_MODEL = "gemini-2.5-pro"
+GEMINI_MODEL = "gemini-3.8-flash"
 EMBEDDING_MODEL = "models/gemini-embedding-2"
 ```
 
