@@ -4,7 +4,7 @@
 [![Python](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.35+-red.svg)](https://streamlit.io)
 [![LangChain](https://img.shields.io/badge/LangChain-0.2+-green.svg)](https://langchain.com)
-[![Gemini](https://img.shields.io/badge/Gemini-2.5_Pro-orange.svg)](https://ai.google.dev)
+[![Gemini](https://img.shields.io/badge/Gemini-3.8_Flash-orange.svg)](https://ai.google.dev)
 
 An AI-powered application that screens resumes against job descriptions using **Gemini 2.5 Pro**, **LangChain**, and **FAISS** semantic search to provide intelligent match scores and hiring recommendations.
 
