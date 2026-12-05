@@ -86,7 +86,7 @@ The app will open at `http://localhost:8501`.
 
 ```env
 GOOGLE_API_KEY=your_api_key_here
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.8-flash
 EMBEDDING_MODEL=models/gemini-embedding-2
 ```
 
@@ -94,7 +94,7 @@ EMBEDDING_MODEL=models/gemini-embedding-2
 
 ```toml
 GOOGLE_API_KEY = "your_api_key_here"
-GEMINI_MODEL = "gemini-2.5-pro"
+GEMINI_MODEL = "gemini-3.8-flash"
 EMBEDDING_MODEL = "models/gemini-embedding-2"
 ```
 
